@@ -22,3 +22,10 @@ def validate_user(username, minlen):
 
 
 
+print(validate_user("blue.kale", 3)) # True
+
+print(validate_user("123.kale", 3)) # Currently True, should be False
+
+print(validate_user("red_quinoa", 4)) # True
+
+print(validate_user("45d_quinoa",3)) # Currently True, should be False
